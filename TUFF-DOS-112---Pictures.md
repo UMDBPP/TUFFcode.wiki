@@ -3,7 +3,7 @@ TUFF DOS 112 Launch
 This launch was rather successful. We zeroed TUFF while hanging and put a 4.4236 lb calibration weight on TUFF before launch. In attendance were JJ, Dan, Malcolm, and Jaxon from the TUFF team.
 
 Details:
-Sunday, 10/18/22 at 10:55AM
+Sunday, 10/16/22 at 10:55AM
 
 Pictures:
 ![known weight](https://user-images.githubusercontent.com/32310846/197459461-e8ed0fb9-4054-479e-b9cf-de2ba2659b4c.jpeg)
