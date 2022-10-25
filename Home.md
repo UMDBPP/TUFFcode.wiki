@@ -1,1 +1,1 @@
-Welcome to the TUFFcode wiki!
+Welcome to the TUFFcode wiki! 🐉
